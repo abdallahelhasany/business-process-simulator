@@ -11,7 +11,11 @@
             <div class="field"><label for="password">Password</label><input id="password" type="password" name="password" required>@error('password')<div class="error">{{ $message }}</div>@enderror</div>
             <button class="btn" type="submit">Sign in</button>
         </form>
-        <p class="muted small" style="margin-top:16px">Demo account: demo@example.com / password</p>
+        <p class="demo-note">
+            <strong>Demo accounts</strong><br>
+            demo@example.com (analyst)<br>
+            Password: <span class="pw">password</span>
+        </p>
     </div>
 </div>
 @endsection
